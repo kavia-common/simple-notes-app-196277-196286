@@ -1,0 +1,63 @@
+.ModalBackdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(17, 24, 39, 0.55);
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  z-index: 50;
+}
+
+.Modal {
+  width: min(560px, 100%);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 24px 60px rgba(17, 24, 39, 0.25);
+  overflow: hidden;
+}
+
+.ModalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.ModalTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: 0.2px;
+}
+
+.ModalBody {
+  padding: 16px;
+}
+
+.ModalFooter {
+  padding: 14px 16px;
+  border-top: 1px solid var(--border);
+  background: #fbfdff;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.IconButton {
+  height: 34px;
+  width: 34px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  cursor: pointer;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1;
+}
+
+.IconButton:hover {
+  color: var(--text);
+  border-color: #cbd5e1;
+}

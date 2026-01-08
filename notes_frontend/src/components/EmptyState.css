@@ -1,0 +1,33 @@
+.EmptyState {
+  border: 1px dashed var(--border);
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 28px 18px;
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+}
+
+.EmptyIcon {
+  height: 44px;
+  width: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: rgba(59, 130, 246, 0.1);
+  color: var(--primary);
+  font-size: 18px;
+}
+
+.EmptyTitle {
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+.EmptyDesc {
+  color: var(--muted);
+  font-size: 13px;
+  max-width: 44ch;
+  text-align: center;
+}

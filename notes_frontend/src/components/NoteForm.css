@@ -1,0 +1,55 @@
+.NoteForm {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.Field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.Label {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.Input,
+.Textarea {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 14px;
+  outline: none;
+  background: #ffffff;
+  color: var(--text);
+}
+
+.Input:focus,
+.Textarea:focus {
+  border-color: rgba(59, 130, 246, 0.6);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.Textarea {
+  resize: vertical;
+  min-height: 140px;
+  line-height: 1.5;
+}
+
+.FormError {
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  background: rgba(239, 68, 68, 0.08);
+  color: #991b1b;
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+.FormActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}

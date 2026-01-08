@@ -1,0 +1,59 @@
+.NoteItem {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  overflow: hidden;
+  display: grid;
+}
+
+.NoteItem.isSelected {
+  border-color: rgba(59, 130, 246, 0.45);
+  box-shadow: 0 8px 24px rgba(59, 130, 246, 0.08);
+}
+
+.NoteMain {
+  text-align: left;
+  padding: 14px 14px 10px 14px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.NoteTitleRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.NoteTitle {
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+.NoteMeta {
+  color: var(--muted);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.NoteContent {
+  margin-top: 8px;
+  color: #334155;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.Muted {
+  color: var(--muted);
+}
+
+.NoteActions {
+  padding: 10px 14px 14px 14px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  border-top: 1px solid var(--border);
+  background: #fbfdff;
+}
